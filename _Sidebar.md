@@ -1,5 +1,4 @@
 [BOOTCAMP 2022](https://github.com/sasban9/bootcamp-2022/wiki)
-
 ***
 * [2023 AUG](https://github.com/sasban9/bootcamp-2023/wiki/2023-AUG)
 * [2023 JUL](https://github.com/sasban9/bootcamp-2023/wiki/2023-JUL)
