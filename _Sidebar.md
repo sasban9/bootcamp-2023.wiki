@@ -1,1 +1,1 @@
-[BOOTCAMP 2022](https://www.udemy.com/instructor/marketplace-insights/?q=Web%20Development&lang=en)
+[BOOTCAMP 2022](https://github.com/sasban9/bootcamp-2023/wiki)
