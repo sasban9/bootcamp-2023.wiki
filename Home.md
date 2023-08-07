@@ -1,6 +1,6 @@
-## Welcome to the **BOOTCAMP REHASH 2023**!
+## Welcome to the **REBOOT 2023**!
 
-Here is the complete list of apps we will build over the next few weeks!
+Here is the complete list of apps we plan to build in 2023!
 
 [Movie Rankings](https://github.com/sasban9/portfolio-3d/wiki/The-Simone-game)
 
