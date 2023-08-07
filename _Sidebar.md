@@ -1,1 +1,1 @@
-[BOOTCAMP 2022](https://github.com/sasban9/bootcamp-2023/wiki)
+[BOOTCAMP 2022](https://github.com/sasban9/bootcamp-2022/wiki)
