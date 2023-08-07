@@ -1,4 +1,4 @@
-Welcome to the **BOOTCAMP REHASH 2023**!
+## Welcome to the **BOOTCAMP REHASH 2023**!
 
 Here is the complete list of apps we will build over the next few weeks!
 
