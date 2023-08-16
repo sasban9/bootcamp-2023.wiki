@@ -14,4 +14,4 @@
 
 [Computer Forensics](https://github.com/sasban9/bootcamp-2023/wiki/Computer-Forensics-Introduction)
 
-`[FAQs](https://github.com/sasban9/bootcamp-2023/wiki/Frequently-Asked-Questions)`
+[FAQs](https://github.com/sasban9/bootcamp-2023/wiki/Frequently-Asked-Questions)`
