@@ -2,8 +2,8 @@
 last updated Jan 2017
 
 1. Welcome
-- what you will learn
-- eclipse for beginners
+- - what you will learn
+- - eclipse for beginners
 
 2. Closed Captions and Subtitles Available for English (article)
 
