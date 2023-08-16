@@ -1,3 +1,5 @@
+https://www.udemy.com/user/erikka-fogleman/
+
 # How long do I have access to this course?
 
 When you purchase a course on Udemy, you have lifetime access! So feel free to watch it at your own pace and re-watch it as many times as you like.
