@@ -1,16 +1,16 @@
-### How long do I have access to this course?
+## How long do I have access to this course?
 
 When you purchase a course on Udemy, you have lifetime access! So feel free to watch it at your own pace and re-watch it as many times as you like.
 
-### I need help with a personal interior design problem.  Can you help me?
+## I need help with a personal interior design problem.  Can you help me?
 
 Due to the high volume of student questions, I can only provide answers related to clarifying the course material.  As a result, I cannot provide individual design advice.  I appreciate your understanding.
 
-### How and when do I get the course certificate?
+## How and when do I get the course certificate?
 
 When you have completed 100% of the course, you can then download your own certificate any time you would like. [Click here to learn how to do this.](https://support.udemy.com/hc/en-us/articles/229603868-Certificate-of-Completion)
 
-### What do I do if I have a question on the course curriculum?
+## What do I do if I have a question on the course curriculum?
 
 Please don’t hesitate to post a question in the Q&A section of the course, as I do respond to questions typically within 3-4 days. You can also send me a private message through the Udemy email system.
 
