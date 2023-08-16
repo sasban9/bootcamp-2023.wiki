@@ -1,7 +1,6 @@
-# Eclipse IDE for Beginners: Increase Your Java Productivity
 https://www.udemy.com/course/luv2code-eclipse-ide-for-beginners/  
 last updated Jan 2017 https://luv2code.com/courses/
-
+# Eclipse IDE for Beginners: Increase Your Java Productivity
 1. Welcome
     - what you will learn
     - Eclipse for beginners
