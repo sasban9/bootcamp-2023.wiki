@@ -2,15 +2,15 @@
 last updated Jan 2017
 
 1. Welcome
-- - what you will learn
-- - eclipse for beginners
+ - what you will learn
+ - eclipse for beginners
 
 2. Closed Captions and Subtitles Available for English (article)
 
 3. How to install Eclipse
-- Topics
-- System Requirements
-- install Eclipse (screencast)
+ - Topics
+ - System Requirements
+ - install Eclipse (screencast)
 
 4. Create a Java Application with Eclipse (screencast 4min)
 
