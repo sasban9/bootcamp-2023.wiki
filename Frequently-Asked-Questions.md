@@ -1,8 +1,8 @@
-## How long do I have access to this course?
+# How long do I have access to this course?
 
 When you purchase a course on Udemy, you have lifetime access! So feel free to watch it at your own pace and re-watch it as many times as you like.
 
-## I need help with a personal interior design problem.  Can you help me?
+# I need help with a personal interior design problem.  Can you help me?
 
 Due to the high volume of student questions, I can only provide answers related to clarifying the course material.  As a result, I cannot provide individual design advice.  I appreciate your understanding.
 
@@ -14,7 +14,7 @@ When you have completed 100% of the course, you can then download your own certi
 
 Please don’t hesitate to post a question in the Q&A section of the course, as I do respond to questions typically within 3-4 days. You can also send me a private message through the Udemy email system.
 
-### Am I able to download this course so I can watch offline?
+## Am I able to download this course so I can watch offline?
 
 Yes, all you need to do is download the Udemy app on your smart phone or tablet and from there you can then watch them offline whenever you’d like. Unfortunately, due to piracy concerns, you will not be able to download the lectures to your computer.
 
