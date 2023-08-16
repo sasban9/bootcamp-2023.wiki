@@ -13,3 +13,5 @@
 [2023 FEB](https://github.com/sasban9/bootcamp-2023/wiki/2023-FEB)
 
 [Computer Forensics](https://github.com/sasban9/bootcamp-2023/wiki/Computer-Forensics-Introduction)
+
+`[FAQs](https://github.com/sasban9/bootcamp-2023/wiki/Frequently-Asked-Questions)`
