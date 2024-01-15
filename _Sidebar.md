@@ -2,6 +2,8 @@
 
 [WORLDCOIN](https://worldcoin.org)
 
+[2023 DEC](https://github.com/sasban9/bootcamp-2023/wiki/2023-DEC)
+[2023 NOV](https://github.com/sasban9/bootcamp-2023/wiki/2023-NOV)
 [2023 OCT](https://github.com/sasban9/bootcamp-2023/wiki/2023-OCT)
 
 [2023 SEP](https://github.com/sasban9/bootcamp-2023/wiki/2023-SEP)
